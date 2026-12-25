@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "3.9",
-  "apkUrl": "https://mortada2909-maker.github.io/EAP-Today-releases/app/EAP-Today-3.9.apk",
-  "notes": "إصلاحات وتحسينات: زرار إيقاف للأذان والذكر، إشعار بزرار إيقاف، الأذان على قناة المنبه، شاشة فحص ذاتي، وفحص تحديث من داخل التطبيق.",
-  "date": "2026-12-21"
+  "versionCode": 13,
+  "versionName": "3.10",
+  "apkUrl": "https://mortada2909-maker.github.io/EAP-Today-releases/app/EAP-Today-3.10.apk",
+  "notes": "إصلاح شريط تاب الموقع: أزرار «رجوع» و«تحديث» و«واتساب/إيميل» مابقتش تتكسر حرف حرف على الشاشات الصغيرة أو مع تكبير خط النظام.",
+  "date": "2026-12-25"
 }
