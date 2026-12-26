@@ -48,21 +48,30 @@
   .details b{color:var(--text)}
   footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:18px;margin-top:40px}
 
-  /* --- من جوّه التطبيق: فريم نضيف + تجميعة الويدجتس --- */
-  .showcase{display:grid;grid-template-columns:1fr;gap:26px;align-items:start;margin:20px 0 4px}
-  .device,.widgets{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0}
+  /* --- من جوّه التطبيق: فريم جهاز نضيف + كروت الويدجتس المستقلة --- */
+  .showcase{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;
+    margin:22px 0 4px;align-items:start}
+  .device{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0}
   .device .phone{width:100%;max-width:290px;padding:9px;border-radius:40px;
     background:linear-gradient(180deg,#2E2E38 0%,#1C1C24 100%);
     border:1px solid #3B3B49;
     box-shadow:0 26px 60px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,255,255,.07)}
   .device .phone img{display:block;width:100%;height:auto;border-radius:31px;background:#111}
-  .widgets img{display:block;width:100%;max-width:460px;height:auto;border-radius:20px;
-    border:1px solid #24242F;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-  .showcase figcaption{font-size:13.5px;color:var(--muted);padding-top:11px;text-align:center}
+  .widgets{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;
+    align-items:start;justify-items:center}
+  .wcard{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0;width:100%}
+  .wcard img{display:block;width:100%;max-width:420px;height:auto;
+    filter:drop-shadow(0 16px 34px rgba(0,0,0,.55))}
+  .showcase figcaption{font-size:13.5px;color:var(--muted);padding-top:12px;
+    text-align:center;line-height:1.65}
   .coming{display:inline-block;margin:18px 0 0;font-size:13px;color:var(--muted);
     border:1px dashed #35353F;border-radius:10px;padding:7px 13px}
-  @media(min-width:880px){
-    .showcase{grid-template-columns:minmax(0,272px) minmax(0,1fr);gap:38px}
+  @media(min-width:900px){
+    .showcase{grid-template-columns:minmax(0,300px) minmax(0,430px);
+      justify-content:center;gap:48px}
+    .widgets{justify-items:center;gap:30px}
+    .wcard.wide img{max-width:420px}
+    .wcard.tall img{max-width:300px}
   }
 </style>
 </head>
@@ -91,14 +100,20 @@
   <div class="showcase">
     <figure class="device">
       <div class="phone">
-        <img src="shots/app-screen.png" alt="الشاشة الرئيسية لتطبيق EAP Today" width="720" height="1497" loading="lazy" decoding="async">
+        <img src="shots/app-screen.png" alt="الشاشة الرئيسية لتطبيق EAP Today" width="720" height="1497" decoding="async">
       </div>
       <figcaption>الشاشة الرئيسية</figcaption>
     </figure>
-    <figure class="widgets">
-      <img src="shots/widgets-collage.png" alt="ويدجتس التطبيق على شاشة الموبايل — كل حاجة في مكان واحد ومواعيد الصلاة" width="1052" height="1597" loading="lazy" decoding="async">
-      <figcaption>الويدجتس — كل حاجة على الشاشة في مكان واحد، ومواعيد الصلاة</figcaption>
-    </figure>
+    <div class="widgets">
+      <figure class="wcard wide">
+        <img src="shots/widget-all-in-one.png" alt="ويدجت التطبيق: كل حاجة في مكان واحد" width="924" height="707" decoding="async">
+        <figcaption>ويدجت «كل حاجة» — الوقت والتاريخ، الصلاة الجاية، والطقس</figcaption>
+      </figure>
+      <figure class="wcard tall">
+        <img src="shots/widget-prayers.png" alt="ويدجت مواعيد الصلاة" width="672" height="710" decoding="async">
+        <figcaption>ويدجت مواعيد الصلاة — الخمس فروض والوقت الفاضل</figcaption>
+      </figure>
+    </div>
   </div>
   <p class="coming">مكان محجوز — تاب ELABYAD AI</p>
 
